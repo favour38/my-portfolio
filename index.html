@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Anita's developer portfolio — selected web projects, practical learning and work in progress.">
+  <title>Anita — Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#">anita<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#projects">See my work ↗</a>
+  </header>
+
+  <main>
+    <section class="wrap hero">
+      <div>
+        <div class="eyebrow">Computer Science student · Developer</div>
+        <h1>Learning by building. <em>Growing</em> with every project.</h1>
+        <p class="hero-copy">I'm Anita, a computer science student working towards becoming a full-stack developer. I enjoy turning ideas into useful web experiences and understanding how things work behind the screen.</p>
+        <div class="hero-actions">
+          <a class="button" href="#projects">Explore my projects <span>↗</span></a>
+          <a class="button outline" href="#contact">Get in touch</a>
+        </div>
+        <p class="hero-note">Currently learning, building and improving one project at a time.</p>
+      </div>
+      <aside class="hero-card profile-card" aria-label="Profile photo">
+        <div class="profile-photo" role="img" aria-label="Profile photo placeholder" >
+          <img src="asset/profile.jpg">
+          <!-- <span>Add your profile photo</span> -->
+        </div>
+      </aside>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="eyebrow">A bit about me</div><h2>Curious by nature.<br>Practical by choice.</h2></div>
+          <p>I’m interested in the process behind a working product — from the interface people use to the logic and data that make it work.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>My journey into development is project-led. I started with the foundations of <strong>HTML, CSS and JavaScript</strong>, then moved into server-side development with <strong>PHP, MySQL and Laravel</strong>.</p>
+            <p>I’m not interested in simply getting code to run. I want to know what each part does, why it is needed, and how the pieces connect. That is the approach I bring to every new project.</p>
+            <p>Outside my technical learning, I’m also building <strong>Shawarma Gourmet</strong> — a small food business that has given me another way to think about products, customers and bringing an idea to life.</p>
+          </div>
+          <div class="facts">
+            <div class="fact"><b>Frontend</b><span>Interfaces and interaction</span></div>
+            <div class="fact"><b>Backend</b><span>PHP, Laravel and databases</span></div>
+            <div class="fact"><b>Learning style</b><span>Build, understand, improve</span></div>
+            <div class="fact"><b>Based in</b><span>Port Harcourt, Nigeria</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="eyebrow">Selected work</div><h2>Things I’ve been building.</h2></div>
+          <p>A mix of practice projects and practical exercises. Each one has helped me work through a different part of web development.</p>
+        </div>
+        <div class="projects">
+          <article class="project">
+            <div class="project-top"><span class="project-type">PHP · Database</span><span class="project-index">01</span></div>
+            <h3>Student Registration System</h3>
+            <p>A registration project built to practise collecting form data, connecting to a database and saving records with PHP and PDO.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>PHP</span><span>MySQL</span><span>PDO</span></div>
+          </article>
+          <article class="project">
+            <div class="project-top"><span class="project-type">PHP · JavaScript</span><span class="project-index">02</span></div>
+            <h3>Salary Calculator</h3>
+            <p>Calculates allowances, deductions and net salary. I used it to practise form validation, PHP calculations, JSON responses and displaying results with JavaScript.</p>
+            <div class="tags"><span>PHP</span><span>JavaScript</span><span>Fetch API</span><span>JSON</span><span>PDO</span></div>
+          </article>
+          <article class="project">
+            <div class="project-top"><span class="project-type">Laravel · Backend</span><span class="project-index">03</span></div>
+            <h3>Simple Contact Form</h3>
+            <p>A Laravel learning project focused on handling submitted messages, routes, controllers, validation and the flow between a form and its backend.</p>
+            <div class="tags"><span>Laravel</span><span>PHP</span><span>Blade</span><span>Routing</span><span>Controllers</span></div>
+          </article>
+          <article class="project">
+            <div class="project-top"><span class="project-type">JavaScript · UI</span><span class="project-index">04</span></div>
+            <h3>Expense Tracker</h3>
+            <p>A browser-based tracker for recording income and expenses, organising transactions by category and keeping data in local storage.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>DOM</span><span>Local Storage</span></div>
+          </article>
+          <article class="project">
+            <div class="project-top"><span class="project-type">JavaScript · API</span><span class="project-index">05</span></div>
+            <h3>Weather App</h3>
+            <p>A weather interface built to practise working with an API, handling loading and error states, and displaying local time using a timezone offset.</p>
+            <div class="tags"><span>JavaScript</span><span>API</span><span>Fetch</span><span>Local Storage</span></div>
+          </article>
+          <article class="project">
+            <div class="project-top"><span class="project-type">JavaScript · Interface</span><span class="project-index">06</span></div>
+            <h3>Movie Search Interface</h3>
+            <p>A movie-search UI exercise focused on displaying movie information, handling search states and saving favourites in the browser.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>API</span></div>
+          </article>
+        </div>
+        <p class="project-note">Some projects are learning exercises rather than deployed products. I’m adding source-code and live-demo links as I prepare each project for my public portfolio.</p>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="eyebrow">Tools & technologies</div><h2>What I’m working with.</h2></div>
+          <p>My toolkit is still growing. These are the technologies I have used in projects or am actively learning.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-group"><h3>Frontend</h3><p>HTML · CSS · JavaScript · DOM manipulation · Responsive layouts · React fundamentals</p></div>
+          <div class="skill-group"><h3>Backend</h3><p>PHP · Laravel · REST-style request and response flow · Form handling · Validation</p></div>
+          <div class="skill-group"><h3>Data & tools</h3><p>MySQL · PDO · JSON · Fetch API · Local Storage · Git · GitHub · VS Code</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="learning">
+          <h2>What’s next?</h2>
+          <p>I’m continuing to strengthen my frontend skills while building my backend knowledge with Laravel and databases. My next goal is to bring both sides together in <strong>complete, full-stack projects</strong> — including a website for Shawarma Gourmet and a movie discovery platform.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="contact">
+          <div class="contact-copy"><div class="eyebrow">Let’s connect</div><h2>Have a project, an idea or an opportunity?</h2><p>I’m open to learning opportunities, collaborations and junior development work.</p></div>
+          <div class="contact-links" aria-label="Contact options">
+            <a class="contact-link" href="mailto:dumneeanita58@gmail.com">
+              <span><strong>Email me</strong><small>dumneeanita58@gmail.com</small></span><span aria-hidden="true">↗</span>
+            </a>
+            <a class="contact-link" href="https://github.com/favour34" target="_blank" rel="noopener noreferrer">
+              <span><strong>Find me on GitHub</strong><small>@favour34</small></span><span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© <span id="year"></span> Anita. Built with care.</span>
+    <span>Port Harcourt, Nigeria</span>
+  </footer>
+    <script src="js/script.js" defer></script>
+</body>
+</html>
